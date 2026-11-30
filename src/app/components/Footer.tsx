@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const FOOTER_DISCLAIMER =
-  "本网站及「塔塔印度支付」为独立运营的第三方服务，并非印度塔塔集团（Tata Group）官方渠道，与 Tata Sons 及其关联公司无隶属、授权或合作关系；名称仅为中文品牌，相关名称及商标归其各自权利人所有。";
+  "本网站及「塔塔印度支付」为独立运营的第三方服务，并不是印度塔塔集团（Tata Group）官方渠道，与 Tata Sons 及其关联公司无隶属、授权或合作关系；名称仅为中文品牌，相关名称及商标归其各自权利人所有。";
 
 type FooterVariant = "default" | "payment-system";
 
