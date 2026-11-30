@@ -54,7 +54,7 @@ export default function PaymentSystemPage() {
             
             <p className="text-xl text-gray-600 mb-12 max-w-4xl mx-auto leading-relaxed">
               专业提供海外三方支付系统搭建服务，覆盖全球17国支付通道，支持纯协议全自动回调、智能预警机器人、
-              精修收银台等核心功能，为海外游戏平台提供2025年最佳支付技术支持
+              精修收银台等核心功能，为海外游戏平台提供2026年最佳支付技术支持
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
@@ -481,7 +481,7 @@ export default function PaymentSystemPage() {
             </p>
             <div className="inline-flex items-center bg-white px-6 py-3 rounded-full shadow-md">
               <Award className="w-6 h-6 text-blue-600 mr-2" />
-              <span className="text-lg font-semibold text-gray-900">🧨 2025最佳海外游戏平台支付通道技术支持</span>
+              <span className="text-lg font-semibold text-gray-900">🧨 2026最佳海外游戏平台支付通道技术支持</span>
             </div>
           </div>
         </div>
@@ -549,7 +549,6 @@ export default function PaymentSystemPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold">塔塔印度支付</h3>
-                  <p className="text-sm text-gray-400">TATA INDIA PAY</p>
                 </div>
               </div>
               <p className="text-gray-400">专业的海外三方支付系统服务商，为出海企业提供安全、快捷的一站式支付解决方案。</p>
@@ -589,7 +588,7 @@ export default function PaymentSystemPage() {
           </div>
           
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 塔塔印度支付 (TATA INDIA PAY). 保留所有权利. | 专业海外三方支付系统服务商</p>
+            <p>&copy; 2026 塔塔印度支付. 保留所有权利. | 专业海外三方支付系统服务商</p>
           </div>
         </div>
       </footer>

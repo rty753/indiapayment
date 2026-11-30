@@ -90,7 +90,7 @@ export default function Home() {
       <section id="products" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">2024印度最佳支付产品</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">2026印度最佳支付产品</h2>
             <p className="text-xl text-gray-600">涵盖印度所有主流支付方式，为您的业务提供全方位支付解决方案</p>
           </div>
           
@@ -503,7 +503,6 @@ export default function Home() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold">塔塔印度支付</h3>
-                  <p className="text-sm text-gray-400">TATA INDIA PAY</p>
                 </div>
               </div>
               <p className="text-gray-400">专业的印度支付服务商，致力于为出海企业提供安全、快捷的一站式跨境支付解决方案。</p>
@@ -543,7 +542,7 @@ export default function Home() {
           </div>
           
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 塔塔印度支付 (TATA INDIA PAY). 保留所有权利. | 印度支付领域的领先专家</p>
+            <p>&copy; 2026 塔塔印度支付. 保留所有权利. | 印度支付领域的领先专家</p>
           </div>
         </div>
       </footer>
