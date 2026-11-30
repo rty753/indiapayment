@@ -7,7 +7,7 @@ import Footer from "../components/Footer";
 export const metadata: Metadata = {
   title: "免责声明 | 塔塔印度支付",
   description:
-    "关于本网站及塔塔印度支付的正式声明：本服务为独立运营的第三方服务，并非印度塔塔集团官方渠道，与印度塔塔集团（Tata Group）、Tata Sons 及其关联公司不存在隶属、授权或合作关系。",
+    "关于本网站及塔塔印度支付的正式声明：本服务为独立运营的第三方服务，并不是印度塔塔集团官方渠道，与印度塔塔集团（Tata Group）、Tata Sons 及其关联公司不存在隶属、授权或合作关系。",
   alternates: {
     canonical: "https://indiapayment.org/disclaimer",
   },
