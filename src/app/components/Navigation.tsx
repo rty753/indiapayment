@@ -24,7 +24,6 @@ export default function Navigation({ currentPage = 'home' }: NavigationProps) {
                 <h2 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                   塔塔印度支付
                 </h2>
-                <p className="text-sm text-gray-500">TATA INDIA PAY</p>
               </div>
             </Link>
           </div>

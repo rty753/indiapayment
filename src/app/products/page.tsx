@@ -380,7 +380,6 @@ export default function ProductsPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold">塔塔印度支付</h3>
-                  <p className="text-sm text-gray-400">TATA INDIA PAY</p>
                 </div>
               </div>
               <p className="text-gray-400">专业的印度支付服务商，致力于为出海企业提供安全、快捷的一站式跨境支付解决方案。</p>
@@ -420,7 +419,7 @@ export default function ProductsPage() {
           </div>
           
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 塔塔印度支付 (TATA INDIA PAY). 保留所有权利. | 印度支付领域的领先专家</p>
+            <p>&copy; 2026 塔塔印度支付. 保留所有权利. | 印度支付领域的领先专家</p>
           </div>
         </div>
       </footer>
