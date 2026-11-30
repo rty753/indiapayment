@@ -1,6 +1,7 @@
 import { ArrowRight, CheckCircle, CreditCard, Globe, Shield, Zap, Users, Star, Clock, Building, MessageCircle, Phone, Award, BarChart3, Target, Smartphone, Wrench } from "lucide-react";
 import Link from "next/link";
 import Navigation from "./components/Navigation";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
@@ -492,60 +493,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-900 text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-              <div className="flex items-center mb-4">
-                <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center mr-3">
-                  <span className="text-white font-bold">🏛️</span>
-                </div>
-                <div>
-                  <h3 className="text-lg font-bold">塔塔印度支付</h3>
-                </div>
-              </div>
-              <p className="text-gray-400">专业的印度支付服务商，致力于为出海企业提供安全、快捷的一站式跨境支付解决方案。</p>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">支付产品</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>印度UPI支付</li>
-                <li>Paytm原生支付</li>
-                <li>PhonePe支付</li>
-                <li>聚合支付通道</li>
-                <li>巴基斯坦支付</li>
-              </ul>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">应用场景</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>游戏充值</li>
-                <li>社交直播</li>
-                <li>电商购物</li>
-                <li>数字内容</li>
-                <li>跨境贸易</li>
-              </ul>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">联系我们</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>📱 Telegram: @zfxt5</li>
-                <li>🌐 官方网站: indiapayment.org</li>
-                <li>🕐 7x24小时技术支持</li>
-                <li>⚡ D0实时结算</li>
-              </ul>
-            </div>
-          </div>
-          
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2026 塔塔印度支付. 保留所有权利. | 印度支付领域的领先专家</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
       </main>
   );
 }

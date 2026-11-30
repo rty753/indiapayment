@@ -2,6 +2,7 @@ import { ArrowLeft, CheckCircle, Globe, Shield, Zap, Users, TrendingUp, DollarSi
 import Link from "next/link";
 import type { Metadata } from "next";
 import Navigation from "../components/Navigation";
+import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
   title: "海外三方支付系统搭建 - 全球支付通道服务商 | 塔塔印度支付",
@@ -538,60 +539,7 @@ export default function PaymentSystemPage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-900 text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-              <div className="flex items-center mb-4">
-                <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center mr-3">
-                  <span className="text-white font-bold">🏛️</span>
-                </div>
-                <div>
-                  <h3 className="text-lg font-bold">塔塔印度支付</h3>
-                </div>
-              </div>
-              <p className="text-gray-400">专业的海外三方支付系统服务商，为出海企业提供安全、快捷的一站式支付解决方案。</p>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">三方支付系统</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>印度支付通道</li>
-                <li>印尼支付通道</li>
-                <li>越南支付通道</li>
-                <li>全球17国支付</li>
-                <li>智能预警系统</li>
-              </ul>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">系统功能</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>纯协议回调</li>
-                <li>查单机器人</li>
-                <li>记账机器人</li>
-                <li>精修收银台</li>
-                <li>跑分平台模式</li>
-              </ul>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">联系我们</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>📱 Telegram: @zfxt5</li>
-                <li>🌐 官方网站: indiapayment.org</li>
-                <li>🕐 7x24小时技术支持</li>
-                <li>⚡ 快速接入部署</li>
-              </ul>
-            </div>
-          </div>
-          
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2026 塔塔印度支付. 保留所有权利. | 专业海外三方支付系统服务商</p>
-          </div>
-        </div>
-      </footer>
+      <Footer variant="payment-system" />
     </main>
   );
 }
